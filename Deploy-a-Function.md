@@ -6,7 +6,7 @@ For all functions in the repository, the images have already been built and publ
 
 ## Using custom function
 
-Take a look at the [Wiki page on how to publish a custom function](github.com/doetlingerlukas/rpi-serverless/wiki/Build-a-Function).
+Take a look at the [Wiki page on how to publish a custom function](https://github.com/doetlingerlukas/rpi-serverless/wiki/Build-a-Function).
 
 ## Deploying a function
 
